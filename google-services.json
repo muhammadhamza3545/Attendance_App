@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1072841582958",
+    "project_id": "madinaattendance",
+    "storage_bucket": "madinaattendance.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1072841582958:android:564dfca2c616d53a2a397f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkCQU5BqteSFNspsOE5bwKLGcDo5oZmnY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
